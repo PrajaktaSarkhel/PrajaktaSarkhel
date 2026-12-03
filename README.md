@@ -66,10 +66,10 @@
 
 ## 💼 Experience
 
-### 🚀 **Hunt Digital Media** | *SDE Intern (Remote)*
+### **Hunt Digital Media** | *SDE Intern (Remote)*
 `Feb 2026 – Oct 2026`
 
-### 🌟 **LinkedIn** | *CoachIn Mentee (Apprenticeship · Remote)*
+### **LinkedIn** | *CoachIn Mentee (Apprenticeship · Remote)*
 `Feb 2026 – Jul 2026`
 
 ## 🛠️ Featured Projects
